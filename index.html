@@ -164,7 +164,7 @@ function resize(){
 }
 onresize=resize
 resize()
-onpointerdown=e=>r.domElement.setPointerCapture(e.pointerId)
+r.domElement.onpointerdown=e=>r.domElement.setPointerCapture(e.pointerId)
 onpointermove=e=>{
  if(e.buttons){
  if(!wide){
@@ -255,6 +255,7 @@ function cinemaFrame(){
 }
 requestAnimationFrame(frame)
 </script>
+
 
 
 <!--The MIT License
