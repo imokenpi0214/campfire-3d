@@ -237,7 +237,7 @@ const lake=new T.Mesh(new T.PlaneGeometry(70,5.2),new T.ShaderMaterial({
  uniform float time;
  void main(){
  vec2 uv=clipPos.xy/clipPos.w*.5+.5;
- uv.x=1.-uv.x;
+ uv.y=1.-uv.y;
  uv.y+=.003*sin(uv.x*94.+time+uv.y*170.)+.002*sin(uv.y*380.-time);
  gl_FragColor=vec4(texture2D(water,uv).rgb*vec3(.69,.79,.86),1.);
  }`
@@ -444,6 +444,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 -->
+
 
 
 
